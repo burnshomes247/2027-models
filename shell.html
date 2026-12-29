@@ -37,7 +37,7 @@ button:disabled{opacity:.6}
 <script id="data" type="application/json">__DATA__</script>
 <script>
 (function(){
-var P=JSON.parse(document.getElementById('data').textContent),K='bh-private';
+var P=JSON.parse(document.getElementById('data').textContent),K='bh-private:'+location.pathname;
 var f=document.getElementById('f'),i=document.getElementById('p'),b=document.getElementById('b'),m=document.getElementById('msg');
 function u(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
 async function open_(pw){
